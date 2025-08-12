@@ -1,0 +1,9 @@
+body{
+    color: rgb(196, 7, 22);
+    background: hsl(216, 100%, 50%);
+ 
+}
+
+header {
+    border-bottom: solid 2px rgb(185, 6, 66);
+}
